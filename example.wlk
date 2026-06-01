@@ -1,4 +1,4 @@
-object pepita {
+object semidios {
   var energy = 100
 
   method energy() = energy
